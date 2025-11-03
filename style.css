@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #222;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 10; /* добавлено — чтобы всё было кликабельно */
+}
+
+/* === HEADER === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #ff5520;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff5520;
+}
+
+.btn {
+  background: #ff5520;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+  position: relative;
+  z-index: 20; /* чтобы не перекрывалось */
+}
+
+.btn:hover {
+  background: #ff784d;
+}
+
+/* === HERO === */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  gap: 30px;
+  position: relative;
+  z-index: 5;
+}
+
+.hero-text {
+  flex: 1 1 400px;
+  position: relative;
+  z-index: 10; /* важное исправление */
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.hero-text h1 span {
+  color: #ff5520;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  color: #555;
+}
+
+.hero-buttons {
+  margin-top: 25px;
+}
+
+.link {
+  color: #ff5520;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.hero img {
+  flex: 1 1 350px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  z-index: 1; /* чтобы не перекрывал текст и кнопки */
+}
+
+/* === CATEGORY === */
+.category {
+  text-align: center;
+  padding: 70px 8%;
+  background: #fff;
+  position: relative;
+  z-index: 5;
+}
+
+.category h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.category span {
+  color: #ff5520;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 220px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  z-index: 5;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 8px 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.price {
+  color: #ff5520;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.add-btn {
+  display: inline-block;
+  background: #ff5520;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+  position: relative;
+  z-index: 10;
+}
+
+.add-btn:hover {
+  background: #ff784d;
+}
+
+/* === INFO === */
+.info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  background: #fff7f3;
+  gap: 30px;
+  position: relative;
+  z-index: 5;
+}
+
+.info-text {
+  flex: 1 1 400px;
+  position: relative;
+  z-index: 10;
+}
+
+.info-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.info-text span {
+  color: #ff5520;
+}
+
+.info-text p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.info-text ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.info-text li {
+  margin-bottom: 10px;
+}
+
+/* === FOOTER === */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #fff;
+  color: #555;
+  font-size: 14px;
+  position: relative;
+  z-index: 10;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 36px;
+  }
+  .card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  nav ul {
+    display: none;
+  }
+  .card {
+    width: 100%;
+  }
+}
